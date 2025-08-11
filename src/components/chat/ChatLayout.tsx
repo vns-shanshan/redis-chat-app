@@ -8,6 +8,8 @@ import {
 import { cn } from "@/lib/utils";
 import { useState, useEffect } from "react";
 
+import Sidebar from "../Sidebar";
+
 interface ChatLayoutProps {
   defaultLayout: number[] | undefined;
 }
@@ -58,7 +60,7 @@ const ChatLayout = ({ defaultLayout = [320, 480] }: ChatLayoutProps) => {
           isCollapsed && "min-w-[80px] transaction-all duration-300 ease-in-out"
         )}
       >
-        Sidebar
+        <Sidebar isCollapsed={isCollapsed} />
       </ResizablePanel>
 
       <ResizableHandle withHandle />
